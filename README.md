@@ -198,7 +198,7 @@ If you use FactMarrow in your research:
 ```bibtex
 @software{factmarrow2025,
   title={FactMarrow: Multi-Agent Analysis of Public Health Documents},
-  author={FactMarrow Contributors},
+  author={Stephen Bilodeau},
   year={2025},
   url={https://github.com/sgbilod/FactMarrow}
 }
