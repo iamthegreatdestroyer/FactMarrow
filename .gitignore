@@ -79,3 +79,7 @@ data/cache/*
 node_modules/
 npm-debug.log
 yarn-error.log
+
+# Editor local-history snapshots. This plugin has captured .env files and a JWT
+# private key into repos with public remotes -- see 2026-08-15 audit.
+.history/
