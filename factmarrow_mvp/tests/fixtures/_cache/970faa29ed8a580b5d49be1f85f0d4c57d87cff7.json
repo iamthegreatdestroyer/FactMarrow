@@ -1,0 +1,1 @@
+{"method": "GET", "url": "https://clinicaltrials.gov/api/v2/studies?query.term=MMR+vaccine+autism&pageSize=3&countTotal=true", "status": 200, "text": "{\"totalCount\":0,\"studies\":[\n\n]}", "fetched_utc": "2026-12-27T14:13:15Z"}
